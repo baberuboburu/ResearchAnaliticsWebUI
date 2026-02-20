@@ -1,0 +1,6 @@
+# すべてのテキストファイルをLF（Unix形式）で扱う設定
+* text=auto eol=lf
+
+# 画像やバイナリはそのまま
+*.png binary
+*.jpg binary
